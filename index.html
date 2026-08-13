@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reshikaa Phones - Quality smartphones at great prices. Trusted since 1992.">
+    <title>Reshikaa Phones | Your Trusted Mobile Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            <span>R</span> RESHIKAA PHONES
+        </a>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <p class="hero-small">TRUSTED SINCE 1992</p>
+
+        <h1>
+            Find Your
+            <span>Perfect Phone</span>
+        </h1>
+
+        <p>
+            Discover the latest smartphones, powerful performance,
+            amazing cameras and great deals at Reshikaa Phones.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#phones" class="btn">
+                Explore Phones
+            </a>
+
+            <a href="contact.html" class="btn btn-outline">
+                Contact Us
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SEARCH -->
+
+<section class="search-section">
+
+    <h2>Find Your Perfect Smartphone</h2>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="phoneSearch"
+            placeholder="Search phone..."
+            onkeyup="searchPhones()"
+        >
+
+        <select
+            id="priceFilter"
+            onchange="filterPhones()"
+        >
+
+            <option value="all">
+                All Prices
+            </option>
+
+            <option value="15">
+                Under ₹15,000
+            </option>
+
+            <option value="25">
+                Under ₹25,000
+            </option>
+
+            <option value="50">
+                Under ₹50,000
+            </option>
+
+        </select>
+
+    </div>
+
+</section>
+
+
+<!-- PHONE COLLECTION -->
+
+<section class="phones-section" id="phones">
+
+    <div class="section-heading">
+
+        <p>OUR COLLECTION</p>
+
+        <h2>Featured Smartphones</h2>
+
+    </div>
+
+
+    <div class="phone-grid" id="phoneGrid">
+
+
+        <!-- PHONE 1 -->
+
+        <div
+            class="phone-card"
+            data-name="iPhone 15"
+            data-price="65"
+        >
+
+            <div class="phone-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1592286927505-2fd5c8f7f3b9?auto=format&fit=crop&w=800&q=80"
+                    alt="iPhone 15"
+                >
+
+                <span class="tag">
+                    PREMIUM
+                </span>
+
+            </div>
+
+            <div class="phone-info">
+
+                <h3>iPhone 15</h3>
+
+                <p>
+                    Powerful performance • Great camera
+                </p>
+
+                <div class="phone-bottom">
+
+                    <strong>₹65,000</strong>
+
+                    <button onclick="showPhoneMessage('iPhone 15')">
+                        Details
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PHONE 2 -->
+
+        <div
+            class="phone-card"
+            data-name="Samsung Galaxy S24"
+            data-price="75"
+        >
+
+            <div class="phone-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=800&q=80"
+                    alt="Samsung Galaxy S24"
+                >
+
+                <span class="tag">
+                    POPULAR
+                </span>
+
+            </div>
+
+            <div class="phone-info">
+
+                <h3>Samsung Galaxy S24</h3>
+
+                <p>
+                    Flagship performance • AMOLED display
+                </p>
+
+                <div class="phone-bottom">
+
+                    <strong>₹75,000</strong>
+
+                    <button onclick="showPhoneMessage('Samsung Galaxy S24')">
+                        Details
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PHONE 3 -->
+
+        <div
+            class="phone-card"
+            data-name="OnePlus 12"
+            data-price="55"
+        >
+
+            <div class="phone-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=800&q=80"
+                    alt="OnePlus 12"
+                >
+
+                <span class="tag">
+                    NEW
+                </span>
+
+            </div>
+
+            <div class="phone-info">
+
+                <h3>OnePlus 12</h3>
+
+                <p>
+                    Fast charging • Smooth performance
+                </p>
+
+                <div class="phone-bottom">
+
+                    <strong>₹55,000</strong>
+
+                    <button onclick="showPhoneMessage('OnePlus 12')">
+                        Details
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PHONE 4 -->
+
+        <div
+            class="phone-card"
+            data-name="Google Pixel 8"
+            data-price="48"
+        >
+
+            <div class="phone-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=800&q=80"
+                    alt="Google Pixel 8"
+                >
+
+            </div>
+
+            <div class="phone-info">
+
+                <h3>Google Pixel 8</h3>
+
+                <p>
+                    AI features • Excellent camera
+                </p>
+
+                <div class="phone-bottom">
+
+                    <strong>₹48,000</strong>
+
+                    <button onclick="showPhoneMessage('Google Pixel 8')">
+                        Details
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PHONE 5 -->
+
+        <div
+            class="phone-card"
+            data-name="Redmi Note 13"
+            data-price="18"
+        >
+
+            <div class="phone-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80"
+                    alt="Redmi Note 13"
+                >
+
+            </div>
+
+            <div class="phone-info">
+
+                <h3>Redmi Note 13</h3>
+
+                <p>
+                    Big display • Great value
+                </p>
+
+                <div class="phone-bottom">
+
+                    <strong>₹18,000</strong>
+
+                    <button onclick="showPhoneMessage('Redmi Note 13')">
+                        Details
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PHONE 6 -->
+
+        <div
+            class="phone-card"
+            data-name="Realme 12 Pro"
+            data-price="30"
+        >
+
+            <div class="phone-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+                    alt="Realme 12 Pro"
+                >
+
+                <span class="tag">
+                    DEAL
+                </span>
+
+            </div>
+
+            <div class="phone-info">
+
+                <h3>Realme 12 Pro</h3>
+
+                <p>
+                    Stylish design • Powerful battery
+                </p>
+
+                <div class="phone-bottom">
+
+                    <strong>₹30,000</strong>
+
+                    <button onclick="showPhoneMessage('Realme 12 Pro')">
+                        Details
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <p id="noPhones" class="no-phones">
+        No phones found.
+    </p>
+
+</section>
+
+
+<!-- WHY US -->
+
+<section class="why-section">
+
+    <div class="section-heading">
+
+        <p>WHY CHOOSE US</p>
+
+        <h2>Shop With Confidence</h2>
+
+    </div>
+
+
+    <div class="features">
+
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                ✓
+            </div>
+
+            <h3>Trusted Since 1992</h3>
+
+            <p>
+                Decades of experience and customer trust.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                📱
+            </div>
+
+            <h3>Latest Phones</h3>
+
+            <p>
+                Discover modern smartphones and technology.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                ₹
+            </div>
+
+            <h3>Great Deals</h3>
+
+            <p>
+                Competitive prices for your favorite phones.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                ★
+            </div>
+
+            <h3>Customer First</h3>
+
+            <p>
+                Your satisfaction is our top priority.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta">
+
+    <div>
+
+        <h2>
+            Ready For Your New Smartphone?
+        </h2>
+
+        <p>
+            Contact Reshikaa Phones today.
+        </p>
+
+    </div>
+
+    <a href="contact.html" class="btn">
+        Get In Touch
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+
+        <div>
+
+            <h2>
+                RESHIKAA PHONES
+            </h2>
+
+            <p>
+                Your trusted mobile phone store since 1992.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="about.html">
+                About Us
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Contact
+            </h3>
+
+            <p>
+                📞 7665578359
+            </p>
+
+            <p>
+                📍 305802, Silora, Kishanganj
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 Reshikaa Phones.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+<script src="style.js"></script>
+
+</body>
+</html>
