@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Contact Us | Reshikaa Phones
+    </title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header class="header">
+
+    <nav class="navbar">
+
+
+        <a href="index.html" class="logo">
+
+            <span>R</span>
+
+            RESHIKAA PHONES
+
+        </a>
+
+
+        <button
+            class="menu-btn"
+            onclick="toggleMenu()"
+        >
+            ☰
+        </button>
+
+
+        <ul class="nav-links" id="navLinks">
+
+            <li>
+                <a href="index.html">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="about.html">
+                    About Us
+                </a>
+            </li>
+
+            <li>
+                <a
+                    href="contact.html"
+                    class="active"
+                >
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<!-- PAGE HERO -->
+
+<section class="page-hero">
+
+    <div>
+
+        <p>
+            WE ARE HERE TO HELP
+        </p>
+
+        <h1>
+            Contact Us
+        </h1>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact-section">
+
+
+    <div class="contact-info">
+
+        <p class="section-label">
+            GET IN TOUCH
+        </p>
+
+
+        <h2>
+            Let's Find Your Next Phone
+        </h2>
+
+
+        <p>
+            Have a question about a smartphone?
+            Want to know about availability or prices?
+            Contact Reshikaa Phones today.
+        </p>
+
+
+        <!-- PHONE -->
+
+        <div class="contact-item">
+
+            <div class="contact-icon">
+                📞
+            </div>
+
+            <div>
+
+                <h3>
+                    Phone
+                </h3>
+
+                <a href="tel:7665578359">
+                    7665578359
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- ADDRESS -->
+
+        <div class="contact-item">
+
+            <div class="contact-icon">
+                📍
+            </div>
+
+            <div>
+
+                <h3>
+                    Address
+                </h3>
+
+                <p>
+                    305802, Silora,
+                    <br>
+                    Kishanganj, Rajasthan
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- BUSINESS -->
+
+        <div class="contact-item">
+
+            <div class="contact-icon">
+                🕘
+            </div>
+
+            <div>
+
+                <h3>
+                    Business
+                </h3>
+
+                <p>
+                    Established Since 1992
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=Silora+Kishanganj+Rajasthan"
+            target="_blank"
+            class="btn"
+        >
+            📍 Open Location
+        </a>
+
+
+    </div>
+
+
+    <!-- CONTACT FORM -->
+
+    <div class="contact-form-container">
+
+        <h2>
+            Send Us A Message
+        </h2>
+
+
+        <form
+            id="contactForm"
+            onsubmit="submitForm(event)"
+        >
+
+
+            <div class="form-group">
+
+                <label for="name">
+                    Your Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="phone">
+                    Phone Number
+                </label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Enter your phone number"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="phoneModel">
+                    Phone Interested In
+                </label>
+
+                <select id="phoneModel">
+
+                    <option value="">
+                        Select a phone
+                    </option>
+
+                    <option>
+                        iPhone 15
+                    </option>
+
+                    <option>
+                        Samsung Galaxy S24
+                    </option>
+
+                    <option>
+                        OnePlus 12
+                    </option>
+
+                    <option>
+                        Google Pixel 8
+                    </option>
+
+                    <option>
+                        Redmi Note 13
+                    </option>
+
+                    <option>
+                        Realme 12 Pro
+                    </option>
+
+                    <option>
+                        Other
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="message">
+                    Message
+                </label>
+
+                <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="Write your message..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="btn full-btn"
+            >
+                Send Message
+            </button>
+
+
+        </form>
+
+
+        <p
+            id="formMessage"
+            class="form-message"
+        ></p>
+
+
+    </div>
+
+</section>
+
+
+<!-- CALL BANNER -->
+
+<section class="contact-banner">
+
+    <h2>
+        Need Help Choosing A Phone?
+    </h2>
+
+    <p>
+        7665578359
+    </p>
+
+    <a
+        href="tel:7665578359"
+        class="btn btn-light"
+    >
+        Call Now
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+
+    <div class="footer-content">
+
+
+        <div>
+
+            <h2>
+                RESHIKAA PHONES
+            </h2>
+
+            <p>
+                Your trusted mobile phone store since 1992.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="about.html">
+                About Us
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Contact
+            </h3>
+
+            <p>
+                📞 7665578359
+            </p>
+
+            <p>
+                📍 305802, Silora, Kishanganj
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 Reshikaa Phones.
+        All Rights Reserved.
+
+    </div>
+
+
+</footer>
+
+
+<script src="style.js"></script>
+
+</body>
+
+</html>
